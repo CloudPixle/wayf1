@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wesley Long Hospital Wayfinding</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="panel">
+        <div class="brand">
+          <div class="logo">WL</div>
+          <div>
+            <p class="eyebrow">Healthcare Navigation</p>
+            <h1>Wesley Long Hospital</h1>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="from">Starting point</label>
+          <select id="from"></select>
+        </div>
+
+        <div class="field-group">
+          <label for="to">Destination</label>
+          <select id="to"></select>
+        </div>
+
+        <button id="routeBtn">Find Route</button>
+
+        <section class="directions">
+          <h2>Turn-by-turn directions</h2>
+          <ol id="directionsList"></ol>
+        </section>
+      </aside>
+
+      <section class="map-stage">
+        <div class="legend">
+          <span><i class="dot from"></i>Start</span>
+          <span><i class="dot to"></i>Destination</span>
+          <span><i class="dot hall"></i>Hallway node</span>
+        </div>
+
+        <svg id="map" viewBox="0 0 1000 650" role="img" aria-label="Hospital indoor map"></svg>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
